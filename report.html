@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>System Metrics Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 40px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        code {
+            background: #eee;
+            padding: 5px;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>System Metrics Monitoring Project</h1>
+
+<div class="section">
+    <h2>Project Description</h2>
+    <p>
+        This project is a Bash-based system monitoring tool designed to run on Ubuntu.
+        It provides live information about CPU usage, CPU temperature, RAM usage,
+        disk usage, and GPU status.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Technologies Used</h2>
+    <ul>
+        <li>Bash Scripting</li>
+        <li>Linux (Ubuntu)</li>
+        <li>System Commands (top, free, df, sensors)</li>
+        <li>Docker</li>
+    </ul>
+</div>
+
+<div class="section">
+    <h2>CPU Monitoring</h2>
+    <p>
+        CPU usage is calculated by reading the idle percentage from the <code>top</code>
+        command and subtracting it from 100 to get the real usage.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Disk Usage</h2>
+    <p>
+        Disk usage is monitored using the <code>df -h /</code> command, which shows
+        the total, used, and available storage of the main system partition in a
+        human-readable format.
+    </p>
+</div>
+
+<div class="section">
+    <h2>GPU Monitoring</h2>
+    <p>
+        GPU information is collected using the <code>nvidia-smi</code> tool when
+        available. If no supported GPU is detected, the system displays a
+        "GPU Not Available" message.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Docker Support</h2>
+    <p>
+        The project was containerized using Docker to ensure portability and easy
+        deployment on different systems.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Conclusion</h2>
+    <p>
+        This project demonstrates how Bash scripting can be used to monitor system
+        resources in real time in a simple and efficient way.
+    </p>
+</div>
+
+</body>
+</html>
